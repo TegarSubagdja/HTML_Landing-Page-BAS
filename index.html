@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaSphere — Intelligent Cloud Infrastructure</title>
+  <meta name="description"
+    content="NovaSphere delivers next-generation cloud infrastructure with AI-driven optimization, real-time analytics, and enterprise-grade security." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+
+  <!-- ============ AMBIENT BACKGROUND ============ -->
+  <div class="ambient-bg" aria-hidden="true" data-parallax-mouse="0.015" data-parallax-scroll="0.05">
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-orb ambient-orb--2"></div>
+    <div class="ambient-orb ambient-orb--3"></div>
+  </div>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top navbar-main" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#" id="navBrand">
+        <span class="navbar-brand-text">NovaSphere</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-1">
+          <li class="nav-item"><a class="nav-link active" href="#hero" id="navHome">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features" id="navFeatures">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing" id="navPricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials" id="navTestimonials">Reviews</a></li>
+        </ul>
+        <div class="ms-lg-4">
+          <a href="#cta" class="btn btn-glow" id="navCta">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero-section" id="hero">
+    <!-- Background Video -->
+    <video class="hero-video-bg" autoplay loop muted playsinline>
+      <source src="247131.mp4" type="video/mp4" />
+    </video>
+    <!-- Overlay -->
+    <div class="hero-video-overlay"></div>
+
+    <div class="container position-relative">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <div class="reveal">
+            <div class="hero-badge glass" data-parallax-mouse="0.04" data-parallax-scroll="-0.02">
+              <span class="dot"></span>
+              Now in Public Beta
+            </div>
+          </div>
+          <h1 class="hero-title reveal reveal-d1 font-display">
+            Build the <span class="text-stroke-gradient">Future</span><br />with <span class="text-gradient-animated">Intelligent Cloud</span>
+          </h1>
+          <p class="hero-subtitle reveal reveal-d2">
+            Deploy, scale, and optimize your applications with AI-powered infrastructure
+            that adapts in real time. Enterprise performance, effortless simplicity.
+          </p>
+          <div class="hero-actions reveal reveal-d3">
+            <a href="#cta" class="btn btn-glow" id="heroCtaPrimary">Start Free Trial</a>
+            <a href="#features" class="btn btn-outline-glass" id="heroCtaSecondary">
+              <i class="bi bi-play-circle me-2"></i>See How It Works
+            </a>
+          </div>
+        </div>
+        <!-- Right side empty to maintain layout alignment and let video show through -->
+        <div class="col-lg-5 offset-lg-1 d-none d-lg-block">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS BAR ============ -->
+  <section class="stats-section" id="stats">
+    <div class="container">
+      <div class="row">
+        <div class="col-6 col-md-3 reveal">
+          <div class="stat-item">
+            <div class="stat-value" data-count="2500">0</div>
+            <div class="stat-label">Enterprise Clients</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 reveal reveal-d1">
+          <div class="stat-item">
+            <div class="stat-value" data-count="140">0</div>
+            <div class="stat-label">Global Data Centers</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 reveal reveal-d2">
+          <div class="stat-item">
+            <div class="stat-value" data-count="99">0</div>
+            <div class="stat-label">% Uptime SLA</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 reveal reveal-d3">
+          <div class="stat-item">
+            <div class="stat-value" data-count="50">0</div>
+            <div class="stat-label">PB Data Processed</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="text-center mb-section-header reveal">
+        <p class="section-label">Core Capabilities</p>
+        <h2 class="section-title font-display">Everything you need to<br /><span class="text-gradient">scale without limits</span></h2>
+        <p class="section-desc centered">
+          From intelligent load balancing to predictive auto-scaling, our platform
+          handles complexity so your team can focus on building.
+        </p>
+      </div>
+
+      <!-- Feature Showcases (Top 3) -->
+      <div class="feature-showcases mb-section-header">
+        
+        <!-- Feature 1: Image Left, Text Right -->
+        <div class="row align-items-center feature-showcase-row">
+          <div class="col-lg-6 mb-4 mb-lg-0 reveal reveal-left">
+            <div class="feature-showcase-img glass p-2 rounded-4" data-parallax-scroll="0.08" style="background: rgba(255,255,255,0.4); backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,0.5); box-shadow: 0 8px 32px rgba(15,23,42,0.03);">
+              <!-- Used the successfully generated image here -->
+              <img src="https://plus.unsplash.com/premium_photo-1744345196350-c55cd2b28cab?fm=jpg&q=60&w=3000&auto=format&fit=crop" alt="AI Optimization" class="img-fluid rounded-3 w-100" style="aspect-ratio: 4/3; object-fit: cover;" />
+            </div>
+          </div>
+          <div class="col-lg-5 offset-lg-1 reveal reveal-right">
+            <div class="feature-icon"><i class="bi bi-cpu"></i></div>
+            <h3 class="font-display mb-3">AI-Powered Optimization</h3>
+            <p class="section-desc">Machine learning models continuously analyze traffic patterns and auto-tune resource allocation for peak efficiency. Experience zero waste and maximum performance.</p>
+            <ul class="feature-list mt-4 list-unstyled">
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-gradient me-2"></i> Predictive auto-scaling</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-gradient me-2"></i> Intelligent load balancing</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-gradient me-2"></i> Real-time cost optimization</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Feature 2: Text Left, Image Right -->
+        <div class="row align-items-center feature-showcase-row">
+          <div class="col-lg-5 order-2 order-lg-1 reveal reveal-left">
+            <div class="feature-icon"><i class="bi bi-shield-check"></i></div>
+            <h3 class="font-display mb-3">Zero-Trust Security</h3>
+            <p class="section-desc">End-to-end encryption, real-time threat detection, and automatic compliance auditing built into every layer. Your data is protected by military-grade protocols.</p>
+            <ul class="feature-list mt-4 list-unstyled">
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-gradient me-2"></i> Automated threat mitigation</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-gradient me-2"></i> End-to-end encryption</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-gradient me-2"></i> Granular access controls</li>
+            </ul>
+          </div>
+          <div class="col-lg-6 offset-lg-1 order-1 order-lg-2 mb-4 mb-lg-0 reveal reveal-right">
+            <div class="feature-showcase-img glass p-2 rounded-4" data-parallax-scroll="0.06" style="background: rgba(255,255,255,0.4); backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,0.5); box-shadow: 0 8px 32px rgba(15,23,42,0.03);">
+              <!-- Unsplash Placeholder (Replaceable) -->
+              <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80" alt="Zero-Trust Security" class="img-fluid rounded-3 w-100" style="aspect-ratio: 4/3; object-fit: cover;" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 3: Image Left, Text Right -->
+        <div class="row align-items-center feature-showcase-row">
+          <div class="col-lg-6 mb-4 mb-lg-0 reveal reveal-left">
+            <div class="feature-showcase-img glass p-2 rounded-4" data-parallax-scroll="0.05" style="background: rgba(255,255,255,0.4); backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,0.5); box-shadow: 0 8px 32px rgba(15,23,42,0.03);">
+              <!-- Unsplash Placeholder (Replaceable) -->
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Real-Time Analytics" class="img-fluid rounded-3 w-100" style="aspect-ratio: 4/3; object-fit: cover;" />
+            </div>
+          </div>
+          <div class="col-lg-5 offset-lg-1 reveal reveal-right">
+            <div class="feature-icon"><i class="bi bi-graph-up-arrow"></i></div>
+            <h3 class="font-display mb-3">Real-Time Analytics</h3>
+            <p class="section-desc">Live dashboards with sub-second latency. Monitor performance, costs, and usage across every deployment natively without third-party integrations.</p>
+            <ul class="feature-list mt-4 list-unstyled">
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-gradient me-2"></i> Custom dashboard builder</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-gradient me-2"></i> Automated weekly reporting</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-gradient me-2"></i> Sub-second query latency</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Additional Capabilities (Grid) -->
+      <div class="text-center mb-section-header mt-5 reveal">
+        <h3 class="font-display h4 mb-0" style="color: var(--text-primary);">Additional Capabilities</h3>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="feature-card" id="featureGlobal">
+            <div class="feature-icon"><i class="bi bi-globe2"></i></div>
+            <h4>Global Edge Network</h4>
+            <p>140+ points of presence worldwide deliver content in under 10ms to 95% of the global population.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal reveal-d1">
+          <div class="feature-card" id="featureScale">
+            <div class="feature-icon"><i class="bi bi-arrows-angle-expand"></i></div>
+            <h4>Infinite Scalability</h4>
+            <p>From zero to millions of requests per second — scale horizontally with one click and zero downtime.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal reveal-d2">
+          <div class="feature-card" id="featureAPI">
+            <div class="feature-icon"><i class="bi bi-code-slash"></i></div>
+            <h4>Developer-First API</h4>
+            <p>RESTful & GraphQL APIs with SDKs in 12 languages. Full CLI support and infrastructure-as-code templates.
+            </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VIDEO SHOWCASE ============ -->
+  <section class="section position-relative" id="showcase">
+    <div class="container text-center">
+      <div class="reveal">
+        <p class="section-label mb-2">Immersive Experience</p>
+        <h2 class="section-title font-display mb-4">See the <span class="text-gradient-animated">Engine</span> in Action</h2>
+        <p class="section-desc centered mb-5">
+          Watch how our real-time infrastructure allocation adapts instantly to traffic spikes without dropping a single packet.
+        </p>
+      </div>
+      
+      <!-- Video Container with Glassmorphism -->
+      <div class="video-showcase-wrapper reveal reveal-scale" data-parallax-scroll="0.04">
+        <div class="video-glass-frame">
+          <div class="video-glow-effect"></div>
+          <video autoplay loop muted playsinline class="showcase-video">
+            <source src="247131.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ============ PRICING ============ -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="text-center mb-section-header reveal">
+        <p class="section-label">Simple Pricing</p>
+        <h2 class="section-title font-display">Plans that grow<br /><span class="text-gradient-animated">with your ambition</span></h2>
+        <p class="section-desc centered">
+          No hidden fees. No surprise invoices. Start free and scale when you're ready.
+        </p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <!-- Starter -->
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="pricing-card" id="pricingStarter">
+            <p class="pricing-tier">Starter</p>
+            <p class="pricing-amount"><span class="currency">$</span>0<span class="period"> /mo</span></p>
+            <p class="pricing-desc">Perfect for side projects and prototyping</p>
+            <ul class="pricing-features">
+              <li><span class="check"><i class="bi bi-check-lg"></i></span> 3 Projects</li>
+              <li><span class="check"><i class="bi bi-check-lg"></i></span> 5 GB Storage</li>
+              <li><span class="check"><i class="bi bi-check-lg"></i></span> Community Support</li>
+              <li><span class="check"><i class="bi bi-check-lg"></i></span> Basic Analytics</li>
+            </ul>
+            <button class="btn btn-outline-glass w-100" id="pricingStarterBtn">Get Started</button>
+          </div>
+        </div>
+        <!-- Pro -->
+        <div class="col-md-6 col-lg-4 reveal reveal-d1">
+          <div class="pricing-card featured" id="pricingPro">
+            <p class="pricing-tier">Pro</p>
+            <p class="pricing-amount"><span class="currency">$</span>49<span class="period"> /mo</span></p>
+            <p class="pricing-desc">For growing teams and production workloads</p>
+            <ul class="pricing-features">
+              <li><span class="check"><i class="bi bi-check-lg"></i></span> Unlimited Projects</li>
+              <li><span class="check"><i class="bi bi-check-lg"></i></span> 500 GB Storage</li>
+              <li><span class="check"><i class="bi bi-check-lg"></i></span> Priority Support</li>
+              <li><span class="check"><i class="bi bi-check-lg"></i></span> Advanced Analytics</li>
+              <li><span class="check"><i class="bi bi-check-lg"></i></span> Custom Domains</li>
+            </ul>
+            <button class="btn btn-glow w-100" id="pricingProBtn">Start Free Trial</button>
+          </div>
+        </div>
+        <!-- Enterprise -->
+        <div class="col-md-6 col-lg-4 reveal reveal-d2">
+          <div class="pricing-card" id="pricingEnterprise">
+            <p class="pricing-tier">Enterprise</p>
+            <p class="pricing-amount"><span class="currency">$</span>199<span class="period"> /mo</span></p>
+            <p class="pricing-desc">Dedicated resources for large-scale operations</p>
+            <ul class="pricing-features">
+              <li><span class="check"><i class="bi bi-check-lg"></i></span> Everything in Pro</li>
+              <li><span class="check"><i class="bi bi-check-lg"></i></span> Unlimited Storage</li>
+              <li><span class="check"><i class="bi bi-check-lg"></i></span> Dedicated Account Manager</li>
+              <li><span class="check"><i class="bi bi-check-lg"></i></span> SLA 99.99% Uptime</li>
+              <li><span class="check"><i class="bi bi-check-lg"></i></span> SSO & SAML</li>
+            </ul>
+            <button class="btn btn-outline-glass w-100" id="pricingEnterpriseBtn">Contact Sales</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="text-center mb-section-header reveal">
+        <p class="section-label">What People Say</p>
+        <h2 class="section-title font-display">Trusted by <span class="text-stroke">engineering</span><br />teams worldwide</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="testimonial-card" id="testimonial1">
+            <p class="testimonial-quote">"NovaSphere cut our deployment time by 80%. The AI optimization alone saved us
+              $30k/month in cloud costs."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">AR</div>
+              <div>
+                <div class="testimonial-name">Ariana Reynolds</div>
+                <div class="testimonial-role">CTO, Meridian Labs</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal reveal-d1">
+          <div class="testimonial-card" id="testimonial2">
+            <p class="testimonial-quote">"The developer experience is unmatched. We migrated our entire stack in a
+              weekend with zero downtime."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">JK</div>
+              <div>
+                <div class="testimonial-name">James Kato</div>
+                <div class="testimonial-role">Lead Engineer, Vex Studio</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal reveal-d2">
+          <div class="testimonial-card" id="testimonial3">
+            <p class="testimonial-quote">"Enterprise-grade security with startup-level simplicity. NovaSphere is what
+              cloud should have always been."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">SL</div>
+              <div>
+                <div class="testimonial-name">Sofia Laurent</div>
+                <div class="testimonial-role">VP of Infra, Zenith AI</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta-section" id="cta">
+    <div class="container">
+      <div class="cta-box reveal">
+        <p class="section-label">Ready to Launch?</p>
+        <h2 class="section-title font-display">Start building the<br /><span class="text-gradient-animated">future today</span></h2>
+        <p class="section-desc centered">
+          Join 2,500+ companies already transforming their infrastructure.
+          No credit card required.
+        </p>
+        <div class="d-flex justify-content-center gap-3 flex-wrap" style="position:relative;z-index:2;">
+          <a href="#" class="btn btn-glow" id="ctaPrimary">Get Started Free</a>
+          <a href="#" class="btn btn-outline-glass" id="ctaSecondary">Talk to Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer-main" id="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand">NovaSphere</div>
+          <p class="footer-text">Next-generation cloud infrastructure designed for the teams that build tomorrow.</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading">Product</h6>
+          <ul class="footer-links">
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Security</a></li>
+            <li><a href="#">Enterprise</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading">Resources</h6>
+          <ul class="footer-links">
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">API Reference</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Changelog</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading">Company</h6>
+          <ul class="footer-links">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading">Legal</h6>
+          <ul class="footer-links">
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 NovaSphere. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    /* ===== Navbar scroll effect ===== */
+    const nav = document.getElementById('mainNav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    /* ===== Scroll reveal ===== */
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    reveals.forEach(el => observer.observe(el));
+
+    /* ===== Counter animation ===== */
+    const counters = document.querySelectorAll('[data-count]');
+    const counterObs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const target = +el.dataset.count;
+        const duration = 2000;
+        const start = performance.now();
+        const step = (now) => {
+          const progress = Math.min((now - start) / duration, 1);
+          const ease = 1 - Math.pow(1 - progress, 3);
+          el.textContent = Math.floor(ease * target).toLocaleString();
+          if (progress < 1) requestAnimationFrame(step);
+          else el.textContent = target.toLocaleString();
+        };
+        requestAnimationFrame(step);
+        counterObs.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(c => counterObs.observe(c));
+
+    /* ===== Active nav highlight on scroll ===== */
+    const sections = document.querySelectorAll('section[id]');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(sec => {
+        const top = sec.offsetTop - 120;
+        if (window.scrollY >= top) current = sec.getAttribute('id');
+      });
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+      });
+    });
+
+    /* ===== Parallax Engine ===== */
+    const parallaxElements = document.querySelectorAll('[data-parallax-scroll], [data-parallax-mouse]');
+    
+    let scrollY = window.scrollY;
+    let mouseX = 0;
+    let mouseY = 0;
+    let targetMouseX = 0;
+    let targetMouseY = 0;
+    let windowHalfX = window.innerWidth / 2;
+    let windowHalfY = window.innerHeight / 2;
+
+    window.addEventListener('scroll', () => { scrollY = window.scrollY; }, { passive: true });
+    window.addEventListener('mousemove', (e) => {
+      targetMouseX = e.clientX - windowHalfX;
+      targetMouseY = e.clientY - windowHalfY;
+    }, { passive: true });
+    window.addEventListener('resize', () => {
+      windowHalfX = window.innerWidth / 2;
+      windowHalfY = window.innerHeight / 2;
+    }, { passive: true });
+
+    function renderParallax() {
+      // Smooth mouse interpolation
+      mouseX += (targetMouseX - mouseX) * 0.05;
+      mouseY += (targetMouseY - mouseY) * 0.05;
+
+      parallaxElements.forEach(el => {
+        let x = 0, y = 0;
+        
+        if (el.hasAttribute('data-parallax-scroll')) {
+          const scrollSpeed = parseFloat(el.getAttribute('data-parallax-scroll'));
+          y -= scrollY * scrollSpeed;
+        }
+        
+        if (el.hasAttribute('data-parallax-mouse')) {
+          const mouseSpeed = parseFloat(el.getAttribute('data-parallax-mouse'));
+          x -= mouseX * mouseSpeed;
+          y -= mouseY * mouseSpeed;
+        }
+        
+        // Use CSS variables for safe translation without breaking base transforms
+        el.style.setProperty('--px', `${x}px`);
+        el.style.setProperty('--py', `${y}px`);
+      });
+      requestAnimationFrame(renderParallax);
+    }
+    
+    if (parallaxElements.length > 0) {
+      requestAnimationFrame(renderParallax);
+    }
+  </script>
+</body>
+
+</html>
