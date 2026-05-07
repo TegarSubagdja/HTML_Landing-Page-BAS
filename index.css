@@ -133,6 +133,12 @@ body {
   }
 }
 
+/* Ensure all major blocks are above the background */
+section, footer {
+  position: relative;
+  z-index: 2;
+}
+
 /* ===== GLASS UTILITY ===== */
 .glass {
   background: var(--bg-glass);
@@ -345,8 +351,9 @@ body {
   display: flex;
   align-items: center;
   position: relative;
-  padding-top: 100px;
+  padding: 120px 0 80px;
   overflow: hidden;
+  z-index: 5;
 }
 
 .hero-video-bg {
@@ -1026,7 +1033,8 @@ body {
   --py: 0px;
   transform: translate3d(var(--px), var(--py), 0);
   will-change: transform;
-  transition: transform 0.1s ease-out;
+  /* Use a faster transition for scroll parallax to avoid "trailing" overlap */
+  transition: transform 0.05s linear;
 }
 
 /* Combine with reveal mechanics smoothly */
@@ -1150,5 +1158,15 @@ body {
 }
 
 .navbar-toggler-icon {
-  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(15,23,42,0.5)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(15,23,42,0.8)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Fix for potential overlap in feature showcase on smaller screens */
+@media (max-width: 991.98px) {
+  .feature-showcase-row [data-parallax-scroll] {
+    transform: none !important;
+  }
+  .feature-showcase-img {
+    margin-bottom: 2rem;
+  }
 }
